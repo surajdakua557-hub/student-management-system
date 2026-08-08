@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Management System</h1>
+
+    <input type="text" id="name" placeholder="Student Name"><br><br>
+
+    <input type="text" id="roll" placeholder="Roll Number"><br><br>
+
+    <input type="email" id="email" placeholder="Email"><br><br>
+
+    <button type="button" id="studentBtn"
+    onclick="addStudent()">Add Student</button>
+    <br><br>
+<input type="text" id="search"
+placeholder="Search Student by name or roll number">
+<br><br>
+<p id="studentCount">Total Students: 0</p>
+    <table border="1" width="100%" id="studentTable">
+    <tr>
+        <th>Name</th>
+        <th>Roll No</th>
+        <th>Email</th>
+        <th>Action</th>
+    </tr>
+
+    <tbody id="studentList"></tbody>
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
